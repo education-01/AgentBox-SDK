@@ -1,0 +1,13 @@
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+python/build/
+python/dist/
+*.whl
+.env
+.env.*
+*.key
+*.pem
+*.enc
+.vscode/
+.idea/
