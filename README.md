@@ -9,6 +9,10 @@
 
 AgentBox SDK 采用与 **E2B** 一致的模块化设计：无需预先实例化 `Client`，直接以 `Sandbox` 作为统一入口，通过 `commands`、`files`、`pty`（以及 AgentBox 特色扩展 `services`、`previews`、`snapshots`）完成云端沙盒全生命周期操作，同时内置开箱即用的 `agentbox` CLI。
 
+- **产品首页**：[AgentBox 官网首页](https://test123456abc.click/service/svc_f07d971aa53cad538a2c/)
+- **用户控制台（查看自己项目的今日 PV / UV 与沙盒状态）**：[打开我的控制台](https://test123456abc.click/service/svc_f07d971aa53cad538a2c/console.html)
+- **免费体验**：想领取独立体验 Token 可在小红书私信「小红薯67DC31C5」、抖音搜索「咕咕嘎嘎」，或直接在本仓库提 Issue。
+
 ---
 
 ## 核心特性
